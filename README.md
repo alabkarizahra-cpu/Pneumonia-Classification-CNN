@@ -1,4 +1,5 @@
 # Pneumonia Classification from Chest X-Rays Using CNN
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/alabkarizahra-cpu/Pneumonia-Classification-CNN/blob/main/Pneumonia_Classification_Reviewed%20%282%29.ipynb)
 
 ## Project Overview
 This project investigates the impact of image preprocessing techniques
