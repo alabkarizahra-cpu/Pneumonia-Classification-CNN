@@ -1,0 +1,22 @@
+{
+  "root": "/content/pneumonia_v2_data/5392a760/chest_xray",
+  "epochs": 25,
+  "size": 160,
+  "batch": 32,
+  "seeds": [
+    42
+  ],
+  "modes": [
+    "baseline",
+    "clahe",
+    "full"
+  ],
+  "split_seed": 42,
+  "threshold": 0.5,
+  "clahe_clip": 2.0,
+  "clahe_grid": [
+    8,
+    8
+  ],
+  "median_kernel": 3
+}
